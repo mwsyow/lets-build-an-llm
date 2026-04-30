@@ -1,2 +1,11 @@
 *.txt
 __pycache__/
+*.pth
+gpt2/
+*.csv
+sms_spam_collection
+*.pdf
+*.zip
+autograd_viz
+*.tsv
+instruction-data.json
